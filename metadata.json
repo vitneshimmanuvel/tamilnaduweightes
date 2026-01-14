@@ -1,0 +1,8 @@
+{
+  "name": "Tamil Nadu Weighing Scale Association Portal",
+  "description": "A comprehensive membership and management platform for manufacturers, dealers, and service providers in the weighing industry across Tamil Nadu.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
